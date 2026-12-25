@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "coupons_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "COUPON_API_KEY": "replace-me",
+      "SHOP_TIME_ZONE": "Asia/Kolkata"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

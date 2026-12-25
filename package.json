@@ -1,0 +1,10 @@
+{
+  "name": "catalyst-coupon-codes",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/coupons_api",
+    "test": "node --test test/*.test.js"
+  }
+}

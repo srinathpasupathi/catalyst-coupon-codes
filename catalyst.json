@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "functions",
+    "targets": ["coupons_api"],
+    "ignore": []
+  }
+}
