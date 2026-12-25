@@ -1,8 +1,10 @@
 # Coupon and voucher codes for a shop, on Catalyst by Zoho
 
-A coupon service for the backend of a shop: it creates campaigns and batches of random codes, checks a code, redeems it for an order, and gives the use back when the order is cancelled. It runs as one serverless function with Data Store on [Catalyst by Zoho](https://catalyst.zoho.com/).
+A coupon service for the backend of a shop: it creates campaigns and batches of random codes, checks a code, redeems it for an order, and gives the use back when the order is cancelled. It runs as one function with Data Store on [Catalyst by Zoho](https://catalyst.zoho.com/).
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
+
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
 
 The hard part of coupons is counting. Twenty orders can arrive with the same single-use code in the same second, a reply can get lost, and an order can be cancelled while its code is still being redeemed. Data Store has no transactions, so most of this code is about those cases.
 
