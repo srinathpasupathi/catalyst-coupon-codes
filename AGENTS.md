@@ -24,7 +24,7 @@ Coupon codes on Catalyst by Zoho. One Advanced I/O function, six Data Store tabl
 - Only an insert into a unique column stops a race. A conditional UPDATE is not a lock.
 - The SDK sends a request again after a broken connection, writes included. `DUPLICATE_VALUE` can be about your own row. Read it back and compare `owner_token`.
 - ZCQL `=` ignores case, a unique column does not. Codes are stored in capitals, names in lower case, and order IDs are looked up by a hash.
-- A SELECT returns at most 300 rows by default, and a query has at most five WHERE conditions by default. ROWID is not in the order of insertion.
+- By default, a SELECT returns at most 300 rows and a query has at most five WHERE conditions. ROWID is not in the order of insertion.
 - One ZCQL DELETE removes at most 300 rows by default, without an error. Repeat it until it reports 0 rows. The answer is `[{ TABLE: { DELETED_ROWS_COUNT: n } }]`.
 - `insertRows` stores nothing if one row has a duplicate value.
 - Whole numbers come back as text. `store.js` converts them.
